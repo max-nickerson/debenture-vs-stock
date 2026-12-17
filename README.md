@@ -17,6 +17,11 @@ Does a company's debenture come back to the price its stock implies? One short n
 
 **On 60 other companies** the 10% rule made about 820 trades, about half made money, and the average was only +0.04 points per trade. That is too small to tell apart from luck (t-stat 0.6). Entry levels of 0, 5, 10, 15 and 20% were tried, plus four versions that also waited for the debenture to be down first. Those four lost money on the other companies.
 
+## Rule B on every company
+[rule_b_all_companies.ipynb](rule_b_all_companies.ipynb) runs the 10% rule on 113 stocks that have debentures. It reads prices from a SQL database through `try_retry(query)` in your own `sql_func.py` (not included), which must return a DataFrame. Blanks are filled for at most 3 days.
+
+On public prices (85 companies, since 2017): 1,175 trades, 50% made money, +0.05 points per trade, t-stat 0.6. Not proven.
+
 ## Result
 Profit in points of par, without interest, after 1 bp each way. Public prices, 2022 to 27/10/2026.
 
