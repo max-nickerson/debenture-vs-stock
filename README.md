@@ -5,7 +5,17 @@ Does a company's debenture come back to the price its stock implies? One short n
 - **A, buy the dip:** buy when the debenture falls well below fair (z-score under -2), sell when it is back at fair, then hold nothing.
 - **B, follow the stock:** hold the debenture only while the stock is up over the last 20 days.
 
-Only want rule B? Open [rule_b.ipynb](rule_b.ipynb): it runs both companies at once.
+## Rule B with fewer trades
+[rule_b.ipynb](rule_b.ipynb) runs both companies at once. It buys only when the stock is up more than 10% in 20 days, and sells when that return falls below zero. Set `ENTER = 0` for the original version.
+
+| | Trades | Made money | Profit (points of par) |
+|---|---|---|---|
+| Rede D'Or, any rise | 48 | 48% | +3.97 |
+| Rede D'Or, above 10% | 17 | 59% | +4.51 |
+| Hapvida, any rise | 53 | 47% | +9.47 |
+| Hapvida, above 10% | 25 | 60% | +9.62 |
+
+**On 60 other companies** the 10% rule made about 820 trades, about half made money, and the average was only +0.04 points per trade. That is too small to tell apart from luck (t-stat 0.6). Entry levels of 0, 5, 10, 15 and 20% were tried, plus four versions that also waited for the debenture to be down first. Those four lost money on the other companies.
 
 ## Result
 Profit in points of par, without interest, after 1 bp each way. Public prices, 2022 to 27/10/2026.
