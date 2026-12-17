@@ -5,6 +5,8 @@ Does a company's debenture come back to the price its stock implies? One short n
 - **A, buy the dip:** buy when the debenture falls well below fair (z-score under -2), sell when it is back at fair, then hold nothing.
 - **B, follow the stock:** hold the debenture only while the stock is up over the last 20 days.
 
+Only want rule B? Open [rule_b.ipynb](rule_b.ipynb): it runs both companies at once.
+
 ## Result
 Profit in points of par, without interest, after 1 bp each way. Public prices, 2022 to 27/10/2026.
 
@@ -31,4 +33,4 @@ Profit in points of par, without interest, after 1 bp each way. Public prices, 2
 | Sheet2 | Date, one column per Rede D'Or debenture (% of par) |
 | Sheet3 | Date, one column per Hapvida debenture (% of par) |
 
-For Hapvida, change the `STOCK, SHEET` line in the first cell.
+For Hapvida, change the `STOCK, SHEET` line in the first cell of `debenture_vs_stock.ipynb`.
