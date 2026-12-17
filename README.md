@@ -1,0 +1,34 @@
+# Debenture vs stock
+
+Does a company's debenture come back to the price its stock implies? One short notebook, two rules:
+
+- **A, buy the dip:** buy when the debenture falls well below fair (z-score under -2), sell when it is back at fair, then hold nothing.
+- **B, follow the stock:** hold the debenture only while the stock is up over the last 20 days.
+
+## Result
+Profit in points of par, without interest, after 1 bp each way. Public prices, 2022 to 27/10/2026.
+
+| | Rede D'Or | Hapvida |
+|---|---|---|
+| A: buy the dip | -2.46 | -21.65 |
+| B: follow the stock | **+3.90** | **+9.36** |
+| Always hold | +3.39 | -28.72 |
+
+![Rule A](rule_a.png)
+![Rede D'Or](result_rdor.png)
+![Hapvida](result_hapv.png)
+
+**Why A loses:** the fair line is mostly a 60-day average of the debenture itself. When the debenture falls, fair falls to meet it, so the gap can close at a loss.
+
+**Limits of B:** only two companies, rule B was chosen after seeing A fail, and indicative prices may not be tradable. Waiting 5 days instead of 2 turns Hapvida negative (-2.73). This is a study, not investment advice.
+
+## Run
+`pip install pandas openpyxl matplotlib jupyter`, put `data.xlsx` beside the notebook and run all cells. The data is not included.
+
+| Sheet | Columns |
+|---|---|
+| Sheet1 | Date, HAPV3, RDOR3 (prices adjusted for splits) |
+| Sheet2 | Date, one column per Rede D'Or debenture (% of par) |
+| Sheet3 | Date, one column per Hapvida debenture (% of par) |
+
+For Hapvida, change the `STOCK, SHEET` line in the first cell.
