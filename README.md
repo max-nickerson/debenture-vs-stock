@@ -22,6 +22,9 @@ Does a company's debenture come back to the price its stock implies? One short n
 
 On public prices (85 companies, since 2017): 1,175 trades, 50% made money, +0.05 points per trade, t-stat 0.6. Not proven.
 
+## Rule B inside a fund
+[fund_rule_b.ipynb](fund_rule_b.ipynb) takes a fund's real debenture book day by day and compares it with two versions that follow the stock signal: **avoid losses** (sell debentures whose stock fell more than 10% in 20 days, spread the money over the rest) and **active** (also 50% more in debentures whose stock rose more than 10%). PnL comes from the fund's positions view, checked against ANBIMA prices; trades happen only on days the debenture traded on B3. Data is saved to `dados/raw`, `dados/clean` and `dados/features` (not in the repo). Needs your own `sql_func.py`.
+
 ## Result
 Profit in points of par, without interest, after 1 bp each way. Public prices, 2022 to 27/10/2026.
 
