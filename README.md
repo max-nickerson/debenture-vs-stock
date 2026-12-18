@@ -29,7 +29,7 @@ On public prices (85 companies, since 2017): 1,175 trades, 50% made money, +0.05
 
 **Version 2:** [fund_rule_b_v2.ipynb](fund_rule_b_v2.ipynb) keeps only the weak side, counts one signal per company, adds a machine-learning filter (meta-labeling: a walk-forward gradient-boosting model that decides whether to act on each signal, trained on total return versus the other debentures) and prints an alert list for today. Reuses `dados/raw` if already downloaded.
 
-**Version 3 (current):** [stock_signal_v3.ipynb](stock_signal_v3.ipynb) trains the machine-learning filter on all companies with stock and debentures since 2021 (weighted by how big each fall was), tests it on an equal-weight book of all those debentures and on the real fund, and saves a daily alert list. Downloads year by year into `dados/raw` and only fetches what's missing.
+**Version 3 (old):** [stock_signal_v3.ipynb](stock_signal_v3.ipynb) trains the machine-learning filter on all companies with stock and debentures since 2021 (weighted by how big each fall was), tests it on an equal-weight book of all those debentures and on the real fund, and saves a daily alert list. Downloads year by year into `dados/raw` and only fetches what's missing.
 
 ## Result
 Profit in points of par, without interest, after 1 bp each way. Public prices, 2022 to 27/10/2026.
