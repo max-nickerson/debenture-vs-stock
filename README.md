@@ -1,5 +1,7 @@
 # Debenture vs stock
 
+**`stock_signal_v5.ipynb` (current):** one row per debenture (duration, rate, spread over CDI or NTN-B, stock, B3 trades). Charts the fund's PnL against the stock rule, the ML that avoids losses, an active ML and CDI. Put it next to `sql_func.py` and run all. The ML in `stock_signal_v3.ipynb` is superseded: its company average price used debentures not yet issued, which leaks the future.
+
 Does a company's debenture come back to the price its stock implies? One short notebook, two rules:
 
 - **A, buy the dip:** buy when the debenture falls well below fair (z-score under -2), sell when it is back at fair, then hold nothing.
